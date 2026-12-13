@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创 EDA CLI 接入检查"
+  short_description: "只检查专业版桌面客户端的 CLI 连接和版本匹配情况，无需打开工程"
+  default_prompt: "使用 $jlc-cli-skill 检查嘉立创 EDA 专业版的 CLI 连接，报告结果后结束。"
